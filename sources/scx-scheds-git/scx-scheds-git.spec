@@ -1,7 +1,7 @@
 %global _default_patch_fuzz 2
-%global commitdate 20261129
-%global commit aa229fdcadfb843b8898c35de7462d31195e64dc
-%global revision 1
+%global commitdate 20261211
+%global commit 9bf450e7af7a24994a9fcf966c92522263c64f6a
+%global revision 2
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 %define _disable_source_fetch 0
@@ -11,7 +11,7 @@
 %endif
 
 Name:           scx-scheds-git
-Version:        1.1.4.%{commitdate}.%{revision}.git.%{shortcommit}
+Version:        1.1.5.%{commitdate}.%{revision}.git.%{shortcommit}
 Release:        1%{?dist}
 Summary:        Sched_ext Schedulers and Tools
 
